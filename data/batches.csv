@@ -1,0 +1,7 @@
+batch_id,sku,item_name,mother_hub,received_at,expiry_date,qa_status,units_on_shelf,dark_stores_stocking
+B-NAN-0925,SKU-NAN-01,Nestle NAN PRO 1 Infant Formula 400g,MH-BLR-1,2026-09-25,2026-10-01,released,40,DS-BLR-014;DS-BLR-022;DS-BLR-031
+B-DPR-0915,SKU-DPR-02,Pampers Baby Wipes 72pc,MH-BLR-1,2026-09-15,2028-03-01,released,120,DS-BLR-022
+B-BRD-1012,SKU-BRD-01,Modern White Bread 400g,MH-HYD-1,2026-10-12,2026-10-16,released,60,DS-HYD-031
+B-TOM-1012,SKU-TOM-01,Tomato Hybrid 1kg,MH-PUN-1,2026-10-12,2026-10-17,released,85,DS-PUN-007
+B-OIL-0928,SKU-OIL-05,Fortune Sunflower Oil 5L,MH-PUN-1,2026-09-28,2027-09-01,released,35,DS-PUN-007
+B-CHO-0921,SKU-CHO-01,Cadbury Dairy Milk Silk 150g,MH-BLR-1,2026-09-21,2027-03-21,released,70,DS-BLR-014

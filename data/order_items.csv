@@ -1,0 +1,34 @@
+order_id,sku,item_name,category,qty,unit_price,batch_id,pick_scan
+O1001,SKU-MLK-01,Nandini Toned Milk 500ml,Dairy,2,0.30,B-MLK-1011,scanned
+O1001,SKU-BRD-01,Modern White Bread 400g,Bakery,1,0.55,B-BRD-1011,scanned
+O1001,SKU-APL-02,Shimla Apple 4pc,Fruits & Vegetables,1,3.70,B-APL-1009,scanned
+O1002,SKU-EGG-01,Farm Fresh Eggs 12pc,Dairy,1,1.10,B-EGG-1008,scanned
+O1002,SKU-RCE-05,India Gate Basmati Rice 1kg,Staples,1,2.40,B-RCE-0901,scanned
+O1002,SKU-DAL-02,Toor Dal 1kg,Staples,1,2.70,B-DAL-0902,scanned
+O1003,SKU-BRD-01,Modern White Bread 400g,Bakery,1,0.55,B-BRD-1012,missing
+O1003,SKU-MLK-01,Nandini Toned Milk 500ml,Dairy,2,0.30,B-MLK-1012,scanned
+O1003,SKU-BTR-01,Amul Butter 100g,Dairy,1,0.70,B-BTR-0930,scanned
+O1003,SKU-BAN-01,Robusta Banana 6pc,Fruits & Vegetables,1,1.30,B-BAN-1011,scanned
+O1004,SKU-NAN-01,Nestle NAN PRO 1 Infant Formula 400g,Baby Care,1,3.40,B-NAN-0925,scanned
+O1004,SKU-DPR-02,Pampers Baby Wipes 72pc,Baby Care,1,2.55,B-DPR-0915,scanned
+O1005,SKU-ATA-01,Aashirvaad Atta 5kg,Staples,1,3.20,B-ATA-0920,scanned
+O1005,SKU-SGR-01,Sugar 1kg,Staples,1,0.55,B-SGR-0918,scanned
+O1005,SKU-OIL-02,Saffola Gold Oil 1L,Staples,1,2.15,B-OIL-0911,scanned
+O1005,SKU-TEA-01,Tata Tea Gold 250g,Beverages,1,1.50,B-TEA-0901,scanned
+O1006,SKU-OIL-05,Fortune Sunflower Oil 5L,Staples,1,15.40,B-OIL-0928,scanned
+O1006,SKU-SLT-01,Tata Salt 1kg,Staples,1,0.35,B-SLT-0901,scanned
+O1006,SKU-SGR-01,Sugar 1kg,Staples,1,0.55,B-SGR-0918,scanned
+O1006,SKU-PAN-01,Amul Paneer 200g,Dairy,1,0.80,B-PAN-1010,scanned
+O1007,SKU-CHP-01,Lays Classic Salted 52g,Snacks,3,0.25,B-CHP-0915,scanned
+O1007,SKU-CKE-01,Coca-Cola 750ml,Beverages,2,0.45,B-CKE-0920,scanned
+O1007,SKU-NMK-01,Haldiram Bhujia 200g,Snacks,1,1.35,B-NMK-0910,scanned
+O1008,SKU-CHO-01,Cadbury Dairy Milk Silk 150g,Snacks,2,1.60,B-CHO-0921,scanned
+O1008,SKU-ICE-01,Amul Vanilla Ice Cream 1L,Frozen,1,1.90,B-ICE-0925,scanned
+O1009,SKU-TOM-01,Tomato Hybrid 1kg,Fruits & Vegetables,1,0.90,B-TOM-1012,scanned
+O1009,SKU-ONI-01,Onion 1kg,Fruits & Vegetables,1,0.65,B-ONI-1010,scanned
+O1009,SKU-POT-01,Potato 1kg,Fruits & Vegetables,1,0.75,B-POT-1010,scanned
+O1010,SKU-ATA-01,Aashirvaad Atta 5kg,Staples,1,3.20,B-ATA-0920,scanned
+O1010,SKU-MLK-01,Nandini Toned Milk 500ml,Dairy,3,0.30,B-MLK-1012,scanned
+O1011,SKU-DOS-01,iD Dosa Batter 1kg,Dairy,1,1.10,B-DOS-1011,scanned
+O1011,SKU-CRD-01,Nandini Curd 500g,Dairy,2,0.45,B-CRD-1011,scanned
+O1011,SKU-COF-01,Bru Filter Coffee 200g,Beverages,1,1.80,B-COF-0915,scanned

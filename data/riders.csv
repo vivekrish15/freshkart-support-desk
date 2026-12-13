@@ -1,0 +1,9 @@
+rider_id,name,phone,fleet_partner,rating,complaints_30d,current_status,distance_km,eta_min
+R01,Ravi Kumar,+91 90080 11111,SwiftFleet,4.6,0,en_route,1.2,11
+R02,Imran Khan,+91 90080 22222,SwiftFleet,4.7,0,idle,0,0
+R03,Srinivas P,+91 90080 33333,DashRiders,4.5,1,idle,0,0
+R04,Mohan Das,+91 90080 44444,SwiftFleet,4.8,0,en_route,0.8,4
+R05,Sachin Patil,+91 90080 55555,DashRiders,4.4,0,idle,0,0
+R06,Amit Jadhav,+91 90080 66666,DashRiders,4.3,1,idle,0,0
+R07,Deepak Yadav,+91 90080 77777,SwiftFleet,3.9,4,idle,0,0
+R08,Ganesh More,+91 90080 88888,DashRiders,4.6,0,en_route,2.1,7

@@ -1,0 +1,9 @@
+customer_id,name,phone,email,city,preferred_language,orders_90d,refunds_90d,refund_value_90d,fraud_score,pass_member
+C001,Ananya Rao,+91 98450 12345,ananya.rao@example.com,Bengaluru,en,34,1,1.20,0.05,yes
+C002,Rohit Sharma,+91 99000 22334,rohit.s@example.com,Pune,hinglish,22,0,0.00,0.08,no
+C003,Lakshmi Reddy,+91 90000 44556,lakshmi.r@example.com,Hyderabad,te,41,2,3.10,0.10,yes
+C004,Priya Nair,+91 97400 66778,priya.nair@example.com,Bengaluru,en,18,0,0.00,0.04,yes
+C005,Arjun Mehta,+91 98860 11223,arjun.m@example.com,Pune,en,27,1,0.90,0.06,no
+C006,Vikram Singh,+91 91234 56789,vikram.s@example.com,Bengaluru,hinglish,15,7,24.60,0.82,no
+C007,Sunita Devi,+91 93412 33445,sunita.d@example.com,Pune,hi,30,0,0.00,0.03,no
+C008,Manjunath Gowda,+91 94480 99887,manju.g@example.com,Bengaluru,kn,25,1,0.75,0.07,yes
